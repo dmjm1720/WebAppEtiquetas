@@ -1,0 +1,5 @@
+WebAppEtiquetas/dist/
+WebAppEtiquetas/build/web/WEB-INF/classes/
+WebAppEtiquetas/nbproject/
+WebAppEtiquetas/build/web/WEB-INF/classes/hibernate.cfg.xml
+WebAppEtiquetas/build/web/WEB-INF/classes/hibernateSae.cfg.xml
